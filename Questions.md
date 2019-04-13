@@ -1,0 +1,3 @@
+* numbering on e3 122v is all screwed up
+* e3 122r: last scholion doesn't comment on a line on 122r, but according to Dindorf it comments on the first line on 123v
+
